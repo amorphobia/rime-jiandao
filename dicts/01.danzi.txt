@@ -12891,6 +12891,8 @@
 雦	jkioio
 偈	jkioiu
 亽	jkioo	#全码
+𰽕	jkiou
+𰽕	jkioua
 𫓯	jkiov
 𫓹	jkiovi
 偮	jkiovi
@@ -20712,6 +20714,8 @@
 挠	nziuva
 恼	nzo
 呶	nzoa
+𰵠	nzoaa
+𰵠	nzoaau
 呶	nzoauv
 𫍢	nzoav
 𫍢	nzoava
